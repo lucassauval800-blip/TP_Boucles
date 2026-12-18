@@ -5,3 +5,9 @@ for i in range(10, -1, -1) :
 print("Démarrage de la station")
 
 #%%
+nombre = int(input("Ecrivez un nombre : "))
+
+for i in range(1, 11):
+    resultat = nombre * i
+    print(f"{nombre} x {i} = {resultat}")
+# %%
